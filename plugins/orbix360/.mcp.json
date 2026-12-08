@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"orbix360": {
+			"type": "http",
+			"url": "https://orbix360.com/mcp"
+		}
+	}
+}
