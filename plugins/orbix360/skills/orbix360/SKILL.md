@@ -29,7 +29,7 @@ Before anything else, call `whoami`.
 
 If there are no Orbix360 tools at all, or `whoami` fails, Orbix360 is not connected. Stop and do not start the job. Tell the customer, in plain words:
 
-- In the Claude chat app (claude.ai or Claude Desktop): open Settings, then Connectors, choose Add custom connector, paste `https://orbix360.com/mcp`, then sign in to Orbix360 when the browser asks.
+- In the Claude chat app (claude.ai or Claude Desktop): open Customize, then Connectors, choose Add custom connector, paste `https://orbix360.com/mcp`, then sign in to Orbix360 when the browser asks.
 - In Claude Code: run `claude mcp add --transport http orbix360 https://orbix360.com/mcp` in a terminal, start Claude Code again and sign in when asked.
 - Other assistants: the steps for each are on https://orbix360.com/developers/mcp
 - Then ask them to send their request again.

@@ -1,6 +1,6 @@
 {
 	"name": "orbix360",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Build and change 360° virtual tours, construction walks and web pages on your Orbix360 account, and upload your photos to them. Carries promotion: Orbix360 has free and paid plans. Some answers from the connector say that an action needs a paid plan (for example publishing an HTML page needs Pro) and link to the Orbix360 plans page. The connector never shows prices or checkout links.",
 	"author": {
 		"name": "Orbix360",
