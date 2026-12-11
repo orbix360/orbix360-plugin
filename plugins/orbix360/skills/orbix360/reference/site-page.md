@@ -15,7 +15,7 @@ Use this when the customer wants a web page (a one-page site) for one of their t
 - Pictures must be stored by Orbix360:
   - Views from the tour: `list_tour_pictures`, or a new view of a scene with `add_page_picture_from_scene`.
   - The customer's own pictures, in the chat app: `create_upload_batch` with the target kind `page_pictures` and the page id, one picture first, then the rest, checked with `get_upload_batch_status`.
-  - In Claude Code with the pictures on disk: `create_page_picture_upload` for each and run the command it answers; check with `get_page_picture_status`.
+  - In Claude Code with the pictures on disk: `create_page_picture_upload` for each and send it with `scripts/upload.sh` (see Upload safely in SKILL.md); check with `get_page_picture_status`.
 - Read the page with `get_site_page`, then write the whole page with `update_site_page`. If it answers that the draft changed, read it again and redo your change.
 
 ## Ask before publishing

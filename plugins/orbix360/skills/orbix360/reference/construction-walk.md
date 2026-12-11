@@ -12,7 +12,7 @@ Use this when the customer has photos from a walk through a building site ("add 
 ## Upload the photos
 
 - In the chat app: `create_upload_batch` with the target kind `walk_import` and the project id. Give the customer the link and say what it accepts (from its answer, including any allowance left on a Free plan). Ask for one photo first, check it with `get_upload_batch_status`, then ask for the rest on the same link, and check until every photo is settled.
-- In Claude Code with the photos on disk: `create_walk_import_upload` for each photo and run the command it answers, one photo first, then the rest.
+- In Claude Code with the photos on disk: `create_walk_import_upload` for each photo and send it with `scripts/upload.sh` (see Upload safely in SKILL.md), one photo first, then the rest.
 - Each accepted photo gives an upload id. Refused photos are named in the answer: tell the customer which and why.
 
 ## Record the walk
