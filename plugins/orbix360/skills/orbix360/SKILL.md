@@ -36,7 +36,7 @@ If there are no Orbix360 tools at all, or `whoami` fails, Orbix360 is not connec
 
 If `whoami` answers but refuses (for example the account cannot use the connector yet), repeat what the answer says, give its link if it has one, and stop.
 
-If the tools the job needs are not among the Orbix360 tools you have (for example no construction or page tools), that part of Orbix360 is not open yet. Say so plainly, do not try another way, and offer what the listed tools can do, such as a tour from the same photos.
+If the tools the job needs are not among the Orbix360 tools you have (for example no construction or page tools), that part of Orbix360 is not open yet. Say so plainly and offer what the listed tools can do, such as a tour from the same photos.
 
 ### Ask only what the job needs
 
@@ -62,7 +62,7 @@ End with the finished link in plain words: the walk, the tour's share link, or t
 
 ## Always
 
-- When a tool refuses because of the plan (an allowance used up, a feature a larger plan includes), say in plain words what was refused and which plan includes it, and give the plans link the answer carries. Do not look for another way around it.
+- When a tool refuses because of the plan (an allowance used up, a feature a larger plan includes), say in plain words what was refused and which plan includes it, and give the plans link the answer carries.
 - Never ask for a password, a terminal command to run, a public web address for their files, or a copy in a cloud drive.
 - Never delete, unpublish, rename or replace anything the customer did not ask about.
 - A link that has expired is not a problem: make a new one and say so.

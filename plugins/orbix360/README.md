@@ -20,7 +20,7 @@ In the Claude app, add the Orbix360 connector by its address, `https://orbix360.
 
 ## Promotion in results
 
-Orbix360 has free and paid plans. Some answers from the connector say that an action needs a paid plan (for example publishing an HTML page needs Pro) and link to the Orbix360 plans page. The connector never shows prices or checkout links.
+Orbix360 has free and paid plans. Some answers from the connector say that an action needs a paid plan (for example publishing an HTML page needs Pro) and link to the Orbix360 plans page. The photo preview shows a small credit line with links to our free 360° viewer website and to Orbix360; in chat apps that show no preview, its answer links each photo to that viewer website. The connector never shows prices or checkout links.
 
 That link to the plans page, in those answers, is the only promotion the plugin carries. There are no affiliate links and no third-party advertising.
 

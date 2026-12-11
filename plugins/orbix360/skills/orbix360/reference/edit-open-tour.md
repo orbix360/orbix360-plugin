@@ -14,10 +14,10 @@ Use this when the customer is looking at one of their tours, usually in the brow
 - Only what the page and the tools cannot tell you: which scene, when it is unclear, and which item, when several match.
 - For several changes at once ("redo all the labels"), list what you will change first, then do it.
 
-## Change it with the tools, not the page
+## Change it with the tools
 
-- Never click through the Orbix360 editor to make a change. Use the tools: `add_info_hotspot`, `update_info_hotspot`, `add_nav_hotspot`, `remove_hotspot`, `add_flat_image`, `update_flat_image`, `remove_flat_image`, `set_scene_heading`, `update_scene`, `reorder_scenes`.
-- Read the page only to see which tour and scene are on screen. Clicking around is slower and uses far more of the customer's allowance than one tool call.
+- Make each change with the tools: `add_info_hotspot`, `update_info_hotspot`, `add_nav_hotspot`, `remove_hotspot`, `add_flat_image`, `update_flat_image`, `remove_flat_image`, `set_scene_heading`, `update_scene`, `reorder_scenes`. One tool call saves the change at once, and it is faster and uses far less of the customer's allowance than clicking through the editor.
+- Use the page to see which tour and scene are on screen.
 - Call `get_tour` before changing anything, for the current ids and looks.
 - Before placing anything, look with `render_view` and read the position off its gridlines.
 - Match the tour's style: a new hotspot copies the icon, colour and size of the tour's existing hotspots of the same kind, as `get_tour` reports them, unless the customer asks otherwise.
