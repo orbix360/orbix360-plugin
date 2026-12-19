@@ -30,3 +30,5 @@ Use this when the customer has photos from a walk through a building site ("add 
 ## Hand over
 
 Call `get_walk` and tell the customer: the walk is recorded, how many photos are placed, how many are left to place, and the walk page link from its answer, where they can place the rest by tapping the plan.
+
+When the customer wants to share the project, call `get_project_share_link` and give them its link: the project has one permanent link for everyone (homeowner, lender or inspector), opened without an account. If its answer says visitors cannot open it yet, say why. Only the customer sets a password, in the project's Settings on orbix360.com.
